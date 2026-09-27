@@ -1,0 +1,29 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Local SQLite database
+app.db
+*.db
+*.sqlite3
+
+# Environment variables
+.env
+.env.*
+
+# Coverage / test artifacts
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+Thumbs.db
