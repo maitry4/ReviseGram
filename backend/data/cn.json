@@ -1,0 +1,132 @@
+{
+ "slug": "cn",
+ "name": "CN",
+ "order": 4,
+ "questions": [
+  {
+   "id": "cn-01",
+   "question": "Hub vs switch vs router?",
+   "answer": "A hub broadcasts data to every device. A switch forwards data by MAC address to the right device. A router connects networks and forwards packets by IP address."
+  },
+  {
+   "id": "cn-02",
+   "question": "Explain the OSI model and its layers.",
+   "answer": "A 7-layer model that standardizes communication: Physical, Data Link, Network, Transport, Session, Presentation, Application."
+  },
+  {
+   "id": "cn-03",
+   "question": "What is a VPN and how is it secure?",
+   "answer": "An encrypted tunnel between your device and a private network over the internet. Encryption protects confidentiality and integrity."
+  },
+  {
+   "id": "cn-04",
+   "question": "Authentication vs authorization?",
+   "answer": "Authentication verifies who you are. Authorization decides what you are allowed to access."
+  },
+  {
+   "id": "cn-05",
+   "question": "What is TCP/IP and how does it map to OSI?",
+   "answer": "A protocol suite for the internet. Its Network Interface layer matches Physical and Data Link, Internet matches Network, Transport matches Transport, Application covers Session, Presentation and Application."
+  },
+  {
+   "id": "cn-06",
+   "question": "TCP vs UDP?",
+   "answer": "TCP is connection-based, reliable and ordered. UDP is connectionless, fast and unreliable, used for streaming and gaming."
+  },
+  {
+   "id": "cn-07",
+   "question": "What is DNS and how does it work?",
+   "answer": "A decentralized system that translates domain names into IP addresses. The browser asks a DNS server, which returns the IP so the browser can connect."
+  },
+  {
+   "id": "cn-08",
+   "question": "What is defense in depth?",
+   "answer": "Using multiple layers of security (firewalls, IDS/IPS, access control, encryption, audits) so if one fails, others still protect."
+  },
+  {
+   "id": "cn-09",
+   "question": "What is encryption and its role in network security?",
+   "answer": "Encoding data with algorithms and keys so only authorized parties can read it, even if intercepted."
+  },
+  {
+   "id": "cn-10",
+   "question": "Layer 2 vs layer 3 switch?",
+   "answer": "Layer 2 forwards by MAC address within a local network. Layer 3 also routes by IP address between networks."
+  },
+  {
+   "id": "cn-11",
+   "question": "What does Spanning Tree Protocol (STP) do?",
+   "answer": "Prevents switching loops by building a loop-free tree with a root bridge and shortest paths."
+  },
+  {
+   "id": "cn-12",
+   "question": "What is routing and the role of a router?",
+   "answer": "Forwarding packets between networks by IP address. A router picks the path so packets reach their destination."
+  },
+  {
+   "id": "cn-13",
+   "question": "What is the principle of least privilege?",
+   "answer": "Give users and systems only the minimum access they need, reducing the attack surface."
+  },
+  {
+   "id": "cn-14",
+   "question": "What are SSL/TLS?",
+   "answer": "Cryptographic protocols that create an encrypted connection, authenticate the server with certificates and protect data from tampering."
+  },
+  {
+   "id": "cn-15",
+   "question": "What is a DDoS attack and how to mitigate it?",
+   "answer": "Flooding a system with traffic from many sources. Mitigate with traffic filtering, rate limiting, load balancers, DDoS protection services and extra capacity."
+  },
+  {
+   "id": "cn-16",
+   "question": "NAT vs PAT?",
+   "answer": "NAT translates private IPs to public IPs. PAT also translates port numbers so many devices share one public IP."
+  },
+  {
+   "id": "cn-17",
+   "question": "How does DHCP work?",
+   "answer": "A device requests an address, the server offers a lease, the device accepts, and the server confirms with IP, subnet mask and gateway."
+  },
+  {
+   "id": "cn-18",
+   "question": "What is the TCP three-way handshake?",
+   "answer": "SYN from client, SYN-ACK from server, ACK from client. Then the connection is open."
+  },
+  {
+   "id": "cn-19",
+   "question": "What are IDS and IPS?",
+   "answer": "An IDS detects and alerts on suspicious activity. An IPS also blocks or modifies the traffic in real time."
+  },
+  {
+   "id": "cn-20",
+   "question": "How do you secure a wireless network?",
+   "answer": "Use WPA2/WPA3, strong unique passwords, update access point firmware, filter MAC addresses, use a guest network and monitor traffic."
+  },
+  {
+   "id": "cn-21",
+   "question": "What is network access control (NAC)?",
+   "answer": "Policies that allow only authorized, compliant devices on the network, using 802.1X, device health checks, endpoint security and VLANs."
+  },
+  {
+   "id": "cn-22",
+   "question": "What are digital certificates and CAs?",
+   "answer": "Certificates prove the identity of a site or person and hold its public key. Trusted Certificate Authorities issue and vouch for them."
+  },
+  {
+   "id": "cn-23",
+   "question": "Vulnerability assessment vs penetration testing?",
+   "answer": "Assessment scans for known weaknesses. Penetration testing simulates real attacks to find what scans miss."
+  },
+  {
+   "id": "cn-24",
+   "question": "Common network attacks and mitigations?",
+   "answer": "DoS (filtering), man-in-the-middle (TLS, certificates), malware (antivirus, patching), phishing (training, MFA), web attacks like SQL injection and XSS (input validation, secure coding)."
+  },
+  {
+   "id": "cn-25",
+   "question": "Symmetric vs asymmetric encryption?",
+   "answer": "Symmetric uses one key for both and is fast, but key sharing is hard. Asymmetric uses a public and private key pair and is more secure but slower."
+  }
+ ]
+}
