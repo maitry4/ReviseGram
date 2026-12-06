@@ -4,6 +4,8 @@ A tiny, mobile-first app to revise the core theory **Subjects** every tech inter
 
 Subjects today: DBMS, OS, OOP, CN. Counts come from the content files in `backend/data/`.
 
+**Live Demo:** https://revisegram-temp.vercel.app/
+
 ## Pages
 
 1. **Home**: a colour Panel per Subject with its question count and a Viewed percentage.
