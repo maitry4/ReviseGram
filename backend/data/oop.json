@@ -5,151 +5,181 @@
  "questions": [
   {
    "id": "oop-01",
+   "priority": "good-to-know",
    "question": "Procedural programming vs OOP?",
    "answer": "Procedural focuses on functions with data kept separate (C). OOP focuses on objects bundling data and methods, with better security and fit for large apps (Java, C++, Python)."
   },
   {
    "id": "oop-02",
+   "priority": "good-to-know",
    "question": "Advantages and disadvantages of OOP?",
    "answer": "Pros: reusability, easier maintenance, data security, modularity, less duplication. Cons: needs good design, extra complexity for small programs, more memory and time."
   },
   {
    "id": "oop-03",
+   "priority": "good-to-know",
    "question": "What is a class?",
    "answer": "A user-defined blueprint with data members and member functions that objects are created from."
   },
   {
    "id": "oop-04",
+   "priority": "good-to-know",
    "question": "What is an object?",
    "answer": "An instance of a class with state and behavior. You must create one to use the class's members."
   },
   {
    "id": "oop-05",
+   "priority": "must-know",
    "question": "What are the main features of OOP?",
    "answer": "The four pillars: encapsulation, abstraction, inheritance, polymorphism."
   },
   {
    "id": "oop-06",
+   "priority": "must-know",
    "question": "What is encapsulation?",
    "answer": "Binding data and the methods that use it into one unit and hiding sensitive data, for example with private members."
   },
   {
    "id": "oop-07",
+   "priority": "must-know",
    "question": "What is abstraction?",
    "answer": "Showing only the necessary information and hiding the rest. Implemented with classes and interfaces."
   },
   {
    "id": "oop-08",
+   "priority": "must-know",
    "question": "What is inheritance and its purpose?",
    "answer": "A child class derives from a parent class and reuses its data and code. It increases reusability and enables runtime polymorphism."
   },
   {
    "id": "oop-09",
+   "priority": "must-know",
    "question": "What is polymorphism and its types?",
    "answer": "Code behaving differently in different contexts. Compile-time (overloading) is resolved early; runtime (overriding) is resolved during execution."
   },
   {
    "id": "oop-10",
+   "priority": "good-to-know",
    "question": "What are access specifiers?",
    "answer": "Keywords like private, public and protected that control who can access class members. They enable encapsulation and data hiding."
   },
   {
    "id": "oop-11",
+   "priority": "must-know",
    "question": "Overloading vs overriding?",
    "answer": "Overloading: same name, different parameters, resolved at compile time. Overriding: a subclass gives a new implementation, resolved at runtime via virtual functions."
   },
   {
    "id": "oop-12",
+   "priority": "good-to-know",
    "question": "What are the limitations of inheritance?",
    "answer": "It can be slower, tightly couples parent and child so changes affect both, and can cause errors if implemented badly."
   },
   {
    "id": "oop-13",
+   "priority": "good-to-know",
    "question": "What types of inheritance exist?",
    "answer": "Single, multiple, multilevel, hierarchical and hybrid."
   },
   {
    "id": "oop-14",
+   "priority": "good-to-know",
    "question": "What is an interface?",
    "answer": "A type that declares methods without bodies. You can't create objects from it; classes implement it."
   },
   {
    "id": "oop-15",
+   "priority": "must-know",
    "question": "Abstract class vs interface?",
    "answer": "An abstract class can have concrete methods, state and constructors, and a class extends only one. An interface is a contract and a class can implement many."
   },
   {
    "id": "oop-16",
+   "priority": "good-to-know",
    "question": "How much memory does a class occupy?",
    "answer": "None. It is only a template. Memory is used when objects are created."
   },
   {
    "id": "oop-17",
+   "priority": "good-to-know",
    "question": "Must you always create objects from a class?",
    "answer": "No. Static methods can be called directly with the class name."
   },
   {
    "id": "oop-18",
+   "priority": "good-to-know",
    "question": "Structure vs class in C++?",
    "answer": "Struct members are public by default; class members are private by default."
   },
   {
    "id": "oop-19",
+   "priority": "must-know",
    "question": "What is a constructor?",
    "answer": "Code that initializes a new object. It has no return type and usually shares the class name (__init__ in Python)."
   },
   {
    "id": "oop-20",
+   "priority": "good-to-know",
    "question": "Types of constructors in C++?",
    "answer": "Default, non-parameterized, parameterized and copy constructors."
   },
   {
    "id": "oop-21",
+   "priority": "good-to-know",
    "question": "What is a destructor?",
    "answer": "A method called automatically when an object is destroyed. In C++ it is ~ClassName; Python uses __del__; Java relies on garbage collection."
   },
   {
    "id": "oop-22",
+   "priority": "good-to-know",
    "question": "Can a constructor be overloaded?",
    "answer": "Yes, with different numbers or types of parameters."
   },
   {
    "id": "oop-23",
+   "priority": "good-to-know",
    "question": "Can a destructor be overloaded?",
    "answer": "No. A class has only one destructor."
   },
   {
    "id": "oop-24",
+   "priority": "good-to-know",
    "question": "What are friend functions and friend classes?",
    "answer": "A friend function or class is allowed to access another class's private and protected members."
   },
   {
    "id": "oop-25",
+   "priority": "must-know",
    "question": "Virtual function vs pure virtual function?",
    "answer": "A virtual function can be overridden in a derived class. A pure virtual function has no body and must be defined by derived classes."
   },
   {
    "id": "oop-26",
+   "priority": "good-to-know",
    "question": "What is an abstract class?",
    "answer": "A class meant only for inheritance that cannot be instantiated. In C++ it has at least one pure virtual function."
   },
   {
    "id": "oop-27",
+   "priority": "must-know",
    "question": "Association vs aggregation vs composition?",
    "answer": "Association: objects are related but independent. Aggregation: weak has-a, child can exist alone. Composition: strong has-a, child's life depends on the parent."
   },
   {
    "id": "oop-28",
+   "priority": "must-know",
    "question": "What is the diamond problem?",
    "answer": "Ambiguity when a class inherits the same base through two parents. C++ solves it with virtual inheritance; Java avoids it by not allowing multiple class inheritance."
   },
   {
    "id": "oop-29",
+   "priority": "must-know",
    "question": "Shallow copy vs deep copy?",
    "answer": "Shallow copy shares nested data, so changes affect both. Deep copy duplicates everything so they are independent."
   },
   {
    "id": "oop-30",
+   "priority": "good-to-know",
    "question": "What is the 'this' keyword?",
    "answer": "A reference to the current object."
   }

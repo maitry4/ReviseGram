@@ -5,101 +5,121 @@
  "questions": [
   {
    "id": "os-01",
+   "priority": "good-to-know",
    "question": "What is an operating system, and what are its main functions?",
    "answer": "Software that manages hardware and lets applications run efficiently. It handles processes, memory, files, devices and the user interface."
   },
   {
    "id": "os-02",
+   "priority": "must-know",
    "question": "Kernel vs user-level process?",
    "answer": "The kernel is the core that talks to hardware and manages resources. User processes run in user space and ask the kernel for services."
   },
   {
    "id": "os-03",
+   "priority": "must-know",
    "question": "What are the process states and how does a process move between them?",
    "answer": "New, ready, running, waiting, terminated. Scheduling decisions and events like I/O or waiting for resources move it between them."
   },
   {
    "id": "os-04",
+   "priority": "must-know",
    "question": "Process vs thread?",
    "answer": "A process is an independent program with its own memory. Threads are lighter units inside a process that share its memory and can run concurrently."
   },
   {
    "id": "os-05",
+   "priority": "good-to-know",
    "question": "Why do we need concurrency control?",
    "answer": "So processes or threads can run together without interfering, avoiding race conditions and keeping data consistent."
   },
   {
    "id": "os-06",
+   "priority": "must-know",
    "question": "How does a context switch work and why is it essential?",
    "answer": "The OS saves the current process's state and loads another's. It creates the illusion of many programs running at once."
   },
   {
    "id": "os-07",
+   "priority": "must-know",
    "question": "What are deadlock and starvation? How to prevent them?",
    "answer": "Deadlock: processes wait on each other's resources forever. Starvation: a process never gets the resources it needs. Prevent with careful resource allocation and timeouts."
   },
   {
    "id": "os-08",
+   "priority": "good-to-know",
    "question": "Symmetric vs asymmetric multiprocessing?",
    "answer": "Symmetric: identical processors share the work equally. Asymmetric: different processors handle different tasks."
   },
   {
    "id": "os-09",
+   "priority": "must-know",
    "question": "What is virtual memory?",
    "answer": "It lets programs use more memory than the RAM available by swapping data between RAM and disk, while also protecting memory."
   },
   {
    "id": "os-10",
+   "priority": "must-know",
    "question": "What is demand paging? Name page replacement algorithms.",
    "answer": "Pages load into memory only when needed. When memory is full, algorithms like LRU, FIFO or Optimal pick which page to replace."
   },
   {
    "id": "os-11",
+   "priority": "good-to-know",
    "question": "How do file systems organize data on disk?",
    "answer": "Using structures like directories, inodes and file allocation tables."
   },
   {
    "id": "os-12",
+   "priority": "good-to-know",
    "question": "FAT vs NTFS vs ext4?",
    "answer": "FAT is simple with few features. NTFS adds security and reliability. ext4 is the common Linux file system."
   },
   {
    "id": "os-13",
+   "priority": "good-to-know",
    "question": "What does the CPU scheduler do?",
    "answer": "Decides which process gets the CPU and for how long, for fairness and efficiency."
   },
   {
    "id": "os-14",
+   "priority": "good-to-know",
    "question": "How are processes prioritized in multitasking?",
    "answer": "With scheduling algorithms such as Round-Robin, Priority-based or Multilevel Queue."
   },
   {
    "id": "os-15",
+   "priority": "good-to-know",
    "question": "What are system calls and how are they invoked?",
    "answer": "The interface through which user programs ask the kernel for I/O, memory or process services. Invoked via software interrupts."
   },
   {
    "id": "os-16",
+   "priority": "must-know",
    "question": "What is mutual exclusion and how is it implemented?",
    "answer": "Only one process uses a shared resource at a time. Done with locks, semaphores or mutexes."
   },
   {
    "id": "os-17",
+   "priority": "good-to-know",
    "question": "How does the OS manage I/O devices?",
    "answer": "Through device drivers, and interrupt-driven I/O to handle devices efficiently."
   },
   {
    "id": "os-18",
+   "priority": "good-to-know",
    "question": "What is virtualization and its benefits?",
    "answer": "Running multiple virtual machines on one physical machine for better resource use, isolation and easier management."
   },
   {
    "id": "os-19",
+   "priority": "good-to-know",
    "question": "What is a process control block (PCB)?",
    "answer": "A data structure holding a process's state, program counter, CPU registers and memory information."
   },
   {
    "id": "os-20",
+   "priority": "good-to-know",
    "question": "How does the OS handle a page fault?",
    "answer": "It checks whether the page is in RAM. If not, it loads it from disk and updates the page table."
   }

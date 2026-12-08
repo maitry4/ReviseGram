@@ -5,151 +5,181 @@
  "questions": [
   {
    "id": "dbms-01",
+   "priority": "good-to-know",
    "question": "What is a DBMS?",
    "answer": "Software that stores, retrieves and organizes data while ensuring security and consistency. Examples: MySQL, PostgreSQL, Oracle, SQL Server."
   },
   {
    "id": "dbms-02",
+   "priority": "good-to-know",
    "question": "Database vs DBMS?",
    "answer": "The database is the data itself. The DBMS is the software that manages it."
   },
   {
    "id": "dbms-03",
+   "priority": "must-know",
    "question": "Explain the ACID properties.",
    "answer": "Atomicity: all or nothing. Consistency: data stays valid. Isolation: transactions don't interfere. Durability: committed changes survive crashes."
   },
   {
    "id": "dbms-04",
+   "priority": "must-know",
    "question": "What are the types of database keys?",
    "answer": "Primary, foreign, candidate, composite and unique keys. They identify rows and link tables."
   },
   {
    "id": "dbms-05",
+   "priority": "must-know",
    "question": "What is normalization and why is it good?",
    "answer": "Organizing data into related tables to remove redundancy. 1NF: atomic values. 2NF: no partial dependencies. 3NF: no transitive dependencies."
   },
   {
    "id": "dbms-06",
+   "priority": "must-know",
    "question": "DELETE vs DROP vs TRUNCATE?",
    "answer": "DELETE removes chosen rows and can be rolled back. TRUNCATE removes all rows but keeps the table. DROP removes the whole table."
   },
   {
    "id": "dbms-07",
+   "priority": "must-know",
    "question": "INNER JOIN vs OUTER JOIN?",
    "answer": "Inner returns only matching rows. Outer also keeps non-matching rows: left, right or full."
   },
   {
    "id": "dbms-08",
+   "priority": "must-know",
    "question": "What is an index and how does it help?",
    "answer": "A data structure that makes lookups faster, like a book index. It slows INSERT, UPDATE and DELETE since it must be updated."
   },
   {
    "id": "dbms-09",
+   "priority": "good-to-know",
    "question": "What is a view?",
    "answer": "A virtual table from a saved query. It simplifies queries and hides sensitive columns, and stores no data itself."
   },
   {
    "id": "dbms-10",
+   "priority": "good-to-know",
    "question": "What are stored procedures and their advantages?",
    "answer": "Precompiled SQL saved in the database. Faster, less network traffic, more secure and centralizes business logic."
   },
   {
    "id": "dbms-11",
+   "priority": "good-to-know",
    "question": "What types of indexes exist?",
    "answer": "Clustered, non-clustered, composite, unique and partial indexes."
   },
   {
    "id": "dbms-12",
+   "priority": "must-know",
    "question": "Clustered vs non-clustered index?",
    "answer": "Clustered sets the physical order of rows (one per table). Non-clustered is a separate structure pointing to rows (many allowed)."
   },
   {
    "id": "dbms-13",
+   "priority": "must-know",
    "question": "How do you optimize a slow query?",
    "answer": "Read the execution plan, add indexes on WHERE, JOIN and ORDER BY columns, avoid SELECT *, use covering indexes and avoid table scans."
   },
   {
    "id": "dbms-14",
+   "priority": "must-know",
    "question": "What are transactions and isolation levels?",
    "answer": "A transaction groups operations into one unit. Isolation levels: read uncommitted, read committed, repeatable read, serializable. Higher is safer but slower."
   },
   {
    "id": "dbms-15",
+   "priority": "good-to-know",
    "question": "What is database partitioning?",
    "answer": "Splitting a large table into smaller pieces that still act as one. Types: horizontal, vertical, hash and range."
   },
   {
    "id": "dbms-16",
+   "priority": "must-know",
    "question": "UNION vs UNION ALL?",
    "answer": "UNION removes duplicates. UNION ALL keeps them and is faster."
   },
   {
    "id": "dbms-17",
+   "priority": "must-know",
    "question": "How do you handle deadlocks?",
    "answer": "The DB kills one transaction to break it. Prevent by accessing tables in the same order, keeping transactions short and retrying."
   },
   {
    "id": "dbms-18",
+   "priority": "good-to-know",
    "question": "What are database constraints?",
    "answer": "Rules that protect data: primary key, foreign key, check, not null and unique."
   },
   {
    "id": "dbms-19",
+   "priority": "good-to-know",
    "question": "What is database replication and its types?",
    "answer": "Copying data to other databases for availability and speed. Types: master-slave, master-master, synchronous and asynchronous."
   },
   {
    "id": "dbms-20",
+   "priority": "good-to-know",
    "question": "What are triggers?",
    "answer": "Procedures that run automatically on INSERT, UPDATE or DELETE. Good for audit logs and timestamps, but hard to debug and can slow things down."
   },
   {
    "id": "dbms-21",
+   "priority": "good-to-know",
    "question": "What is sharding and its trade-offs?",
    "answer": "Splitting a database across servers by a shard key. Scales well but makes queries, transactions and rebalancing across shards harder."
   },
   {
    "id": "dbms-22",
+   "priority": "must-know",
    "question": "What is the CAP theorem?",
    "answer": "A distributed system can guarantee only two of consistency, availability and partition tolerance."
   },
   {
    "id": "dbms-23",
+   "priority": "good-to-know",
    "question": "How do you design a schema for high concurrency?",
    "answer": "Use optimistic locking with version columns, partition hot tables, avoid wide indexes and prefer append-mostly writes."
   },
   {
    "id": "dbms-24",
+   "priority": "good-to-know",
    "question": "What is MVCC?",
    "answer": "Keeps multiple versions of each row so readers don't block writers and each transaction sees a consistent snapshot. Costs extra storage."
   },
   {
    "id": "dbms-25",
+   "priority": "good-to-know",
    "question": "What are materialized views?",
    "answer": "Views whose query results are stored on disk. Great for expensive reports, but data can be stale until refreshed."
   },
   {
    "id": "dbms-26",
+   "priority": "good-to-know",
    "question": "How do you handle datasets larger than memory?",
    "answer": "Partition, use range-scan friendly indexes, columnar storage, caching and pagination, read replicas and archive old data."
   },
   {
    "id": "dbms-27",
+   "priority": "good-to-know",
    "question": "Pessimistic vs optimistic locking?",
    "answer": "Pessimistic locks immediately and suits high contention. Optimistic checks for conflicts at commit and suits read-heavy workloads."
   },
   {
    "id": "dbms-28",
+   "priority": "good-to-know",
    "question": "What is denormalization and when is it appropriate?",
    "answer": "Adding redundancy to avoid expensive joins. Use when reads matter more than writes; risk is inconsistent data."
   },
   {
    "id": "dbms-29",
+   "priority": "good-to-know",
    "question": "How do you design for disaster recovery and high availability?",
    "answer": "Redundancy everywhere: replication with automatic failover, backups with point-in-time recovery, load balancers, monitoring and tested failover plans."
   },
   {
    "id": "dbms-30",
+   "priority": "good-to-know",
    "question": "What is connection pooling and why does it matter?",
    "answer": "Reusing a cache of open database connections instead of creating new ones. Faster responses, lower load, controlled resources."
   }
