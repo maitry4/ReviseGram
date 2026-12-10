@@ -11,3 +11,4 @@ class InterviewQuestion(BaseModel):
     question: str
     answer: str
     position: int
+    priority: str
