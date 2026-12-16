@@ -6,6 +6,7 @@ export const IconBack = () => <Svg><path d="M15 6l-6 6 6 6" /></Svg>;
 export const IconArrow = ({ size }) => <Svg size={size}><path d="M5 12h14M13 6l6 6-6 6" /></Svg>;
 export const IconBookmark = ({ filled = false, size }) => <Svg size={size} fill={filled ? "currentColor" : "none"}><path d="M7 4h10v16l-5-4-5 4z" /></Svg>;
 export const IconHome = () => <Svg><path d="M4 11l8-7 8 7v9H4zM10 20v-6h4v6" /></Svg>;
+export const IconSearch = () => <Svg><circle cx="11" cy="11" r="7" /><path d="M20 20l-3.5-3.5" /></Svg>;
 export const IconUser = () => <Svg><circle cx="12" cy="8" r="4" /><path d="M4 21c1-4 4-6 8-6s7 2 8 6" /></Svg>;
 export const IconBulb = () => <Svg><path d="M9 18h6M10 21h4M12 3a6 6 0 00-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0012 3z" /></Svg>;
 export const IconChevron = ({ up = false }) => <Svg style={{ transform: up ? "rotate(180deg)" : "none" }}><path d="M6 9l6 6 6-6" /></Svg>;
