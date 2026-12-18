@@ -1,24 +1,26 @@
 import { useEffect, useRef, useState } from "react";
 import { useBookmarks } from "../hooks/useBookmarks.js";
 import { useViewed } from "../hooks/useViewed.js";
+import { getViewedMap } from "../state/viewed.js";
 import { themeFor, themeVars } from "../theme.js";
 import { IconBack, SubjectIcon } from "./icons.jsx";
 import InterviewQuestionView from "./InterviewQuestionView.jsx";
 import Message from "./Message.jsx";
 import ProgressBar from "./ProgressBar.jsx";
 
-export default function QuestionFeed({ title, subject, onBack, questions, loading, error, emptyText = "Nothing here yet.", startIndex = 0 }) {
+export default function QuestionFeed({ title, subject, onBack, questions, loading, error, emptyText = "Nothing here yet.", startIndex = 0, filterBar = null }) {
   const [index, setIndex] = useState(startIndex);
   const ref = useRef(null);
   const { isBookmarked, toggle } = useBookmarks();
-  const { isViewed, mark } = useViewed();
+  const { mark } = useViewed();
   const list = questions || [];
   const total = list.length;
 
   useEffect(() => {
-    if (startIndex && ref.current) ref.current.scrollTop = startIndex * ref.current.clientHeight;
-  }, [total]);
-  useEffect(() => { if (list[index]) mark(list[index]); }, [index, total]);
+    setIndex(startIndex);
+    if (ref.current) ref.current.scrollTop = startIndex * ref.current.clientHeight;
+  }, [questions, startIndex]);
+  useEffect(() => { if (list[index]) mark(list[index]); }, [index, list]);
 
   const onScroll = () => {
     if (ref.current.clientHeight > 0) {
@@ -26,7 +28,9 @@ export default function QuestionFeed({ title, subject, onBack, questions, loadin
     }
   };
   const next = () => ref.current.scrollBy?.({ top: ref.current.clientHeight, behavior: "smooth" });
-  const progressValue = subject ? list.filter(isViewed).length : (total > 0 ? Math.min(index + 1, total) : 0);
+  const subjectViewed = subject ? (getViewedMap()[subject.slug] || []).length : 0;
+  const progressValue = subject ? subjectViewed : (total > 0 ? Math.min(index + 1, total) : 0);
+  const progressMax = subject ? (subject.count ?? total) : total;
 
   return (
     <div className="feed-wrap">
@@ -41,7 +45,8 @@ export default function QuestionFeed({ title, subject, onBack, questions, loadin
           <div><p className="hero-name">{subject.name}</p><p className="hero-meta">{subject.count} Questions</p></div>
         </div>
       )}
-      <div className="feed-progress"><ProgressBar value={progressValue} max={total} /></div>
+      {filterBar}
+      <div className="feed-progress"><ProgressBar value={progressValue} max={progressMax} /></div>
       {error && <Message text="Couldn't load questions. Check the backend and try again." />}
       {!loading && !error && total === 0 && <Message text={emptyText} />}
       <div className="feed" ref={ref} onScroll={onScroll}>
